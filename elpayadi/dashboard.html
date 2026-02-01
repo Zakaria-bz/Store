@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم الاحترافية</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <h2>لوحة التحكم</h2>
+            <div class="stats">
+                <p>عدد المنتجات: <span id="products-count">0</span></p>
+                <p>عدد الفئات: <span id="categories-count">0</span></p>
+            </div>
+            <div class="category-section">
+                <h3>الفئات</h3>
+                <input type="text" id="new-category" placeholder="إضافة فئة جديدة">
+                <button id="add-category-btn">إضافة</button>
+                <div id="categories-list">لا توجد فئات حتى الآن</div>
+            </div>
+            <button id="logout-btn">تسجيل الخروج</button>
+        </aside>
+
+        <main class="main-content">
+            <section class="add-product-section">
+                <h3>إضافة منتج جديد</h3>
+                <form id="add-product-form">
+                    <input type="text" id="product-title" placeholder="اسم المنتج" required>
+                    <input type="text" id="product-price" placeholder="السعر" required>
+                    <select id="product-currency">
+                        <option value="$">دولار $</option>
+                        <option value="DA">دينار DA</option>
+                        <option value="€">يورو €</option>
+                    </select>
+                    <select id="product-category" required></select>
+                    <textarea id="product-desc" placeholder="الوصف"></textarea>
+                    <input type="url" id="product-image-url" placeholder="رابط الصورة">
+                    <input type="file" id="product-image-file" accept="image/*">
+                    <button type="submit">إضافة المنتج</button>
+                </form>
+            </section>
+
+            <section class="products-section">
+                <h3>المنتجات الحالية</h3>
+                <div id="products-list" class="products-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Edit Product Modal -->
+    <div id="edit-product-modal" class="modal">
+        <div class="modal-content animate">
+            <span class="close" id="close-edit">&times;</span>
+            <h3>تعديل المنتج</h3>
+            <form id="edit-product-form">
+                <input type="text" id="edit-title" placeholder="اسم المنتج" required>
+                <div class="price-container">
+                    <input type="number" id="edit-price" placeholder="السعر" required>
+                    <select id="edit-currency">
+                        <option value="$">دولار $</option>
+                        <option value="DA">دينار DA</option>
+                        <option value="€">يورو €</option>
+                    </select>
+                </div>
+                <select id="edit-category" required></select>
+                <textarea id="edit-desc" placeholder="الوصف"></textarea>
+                <input type="url" id="edit-image-url" placeholder="رابط الصورة">
+                <input type="file" id="edit-image-file" accept="image/*">
+                <div id="edit-image-preview" class="image-preview"></div>
+                <button type="submit">حفظ التعديل</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Delete Category Modal -->
+    <div id="delete-category-modal" class="modal">
+        <div class="modal-content animate">
+            <h3>تأكيد الحذف</h3>
+            <p id="delete-cat-msg"></p>
+            <div class="modal-actions">
+                <button id="cancel-delete">إلغاء</button>
+                <button id="confirm-delete">حذف</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/dashboard.js"></script>
+</body>
+
+</html>

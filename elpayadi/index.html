@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتجر الذكي</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo-box">
+                <h1>المتجر الذكي</h1>
+            </div>
+            <div class="search-wrapper">
+                <input type="search" class="search-input" placeholder="ما الذي تبحث عنه؟">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="heart-box">
+                <button class="icon-heart" id="fav-toggle">
+                    <i class="fa fa-heart"></i>
+                    <span class="fav-count" id="fav-count">0</span>
+                </button>
+
+                <div class="fav-dropdown" id="fav-dropdown">
+                    <h4>المفضلة</h4>
+                    <div class="fav-items" id="fav-items"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <h2>مع البياضي تكون ديما راضي</h2>
+        <h4>اختر المنتجات التي تعجبك قبل أن تأتي للمحل</h4>
+
+        <div class="images-box">
+            <img src="img/banners/banner1.jpg">
+            <img src="img/banners/banner2.jpg">
+            <img src="img/banners/banner3.jpg">
+            <img src="img/banners/banner4.jpg">
+        </div>
+
+        <div class="slider-nav">
+            <button class="prev"><i class="fa fa-chevron-right"></i></button>
+            <button class="next"><i class="fa fa-chevron-left"></i></button>
+        </div>
+
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+    </main>
+
+    <section class="shop-section">
+
+        <aside class="sidebar">
+            <h3>الأصناف</h3>
+            <ul id="categories-list"></ul>
+        </aside>
+
+        <div class="products" id="products-container"></div>
+
+    </section>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

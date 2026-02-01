@@ -1,0 +1,181 @@
+/* Product Details */
+
+.product-details {
+    max-width: 1100px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    gap: 30px;
+}
+
+.product-details img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    background: #f8fafc;
+    border-radius: 15px;
+    padding: 0;
+}
+
+
+.product-details h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.product-details .price {
+    font-size: 26px;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.product-details .desc {
+    color: var(--muted-text);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.product-details .actions {
+    display: flex;
+    gap: 15px;
+}
+
+.product-details .actions button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* زر إضافة / حذف من المفضلة */
+.fav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: var(--secondary-color);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.fav i {
+    font-size: 18px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.fav:hover {
+    background-color: var(--danger-color);
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.fav:hover i {
+    transform: scale(1.2) rotate(-10deg);
+}
+
+.remove-fav {
+    background-color: var(--danger-color);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.remove-fav:hover {
+    background-color: #b91c1c;
+    transform: scale(1.1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.fav-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.desc-btn {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.25s ease;
+}
+
+.desc-btn:hover {
+    background-color: #1e40af;
+    transform: scale(1.05);
+}
+
+/* منتجات مشابهة */
+
+.related-wrapper {
+    margin: 60px 10px 30px;
+    overflow: hidden;
+}
+
+.related-wrapper h3 {
+    margin-bottom: 15px;
+    padding-right: 10px;
+}
+
+.related-track {
+    display: flex;
+    gap: 16px;
+    animation: scrollRelated 30s linear infinite;
+}
+
+.related-wrapper:hover .related-track {
+    animation-play-state: paused;
+}
+
+@keyframes scrollRelated {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.related-item {
+    min-width: 220px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+    cursor: pointer;
+    transition: transform .3s;
+}
+
+.related-item:hover {
+    transform: translateY(-6px);
+}
+
+.related-item img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 14px 14px 0 0;
+}
+
+.related-item h4 {
+    padding: 10px;
+    font-size: 15px;
+}
